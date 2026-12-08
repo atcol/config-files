@@ -29,6 +29,7 @@ in
   grill-me  = "${upstream}/productivity/grill-me";
   grill-with-docs = "${upstream}/engineering/grill-with-docs";
   retro = "${upstream}/engineering/retro";
+  teach = "${upstream}/productivity/teach";
   wayfinder = "${upstream}/engineering/wayfinder";
 
   # Delegated to at runtime by the entry points above
