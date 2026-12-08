@@ -11,6 +11,7 @@ let
     gpus = "git push";
     gpusu = "git push --set-upstream origin ";
     gcom = "git commit ";
+    ce = "codex exec";
   };
 
   # Matt Pocock's skills, vendored as a pinned git submodule.
